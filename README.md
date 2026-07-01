@@ -54,7 +54,7 @@ $$Y = \beta_0 + \beta_1X + \epsilon$$
 
 ### Project Prerequisites
 Ensure your local analysis system has the following core runtime environments configured:
-*   **Python 3.9+** or **R Environment v4.0+**
+*   **Next Js** or **R Environment v4.0+**
 *   Analysis Libraries: `pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`
 
 ### Installation Steps
